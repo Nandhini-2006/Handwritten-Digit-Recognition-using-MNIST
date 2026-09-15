@@ -1,4 +1,4 @@
-# 📌 Handwritten Digit Recognition using MNIST
+# Handwritten Digit Recognition using MNIST
 
 A neural network that recognizes handwritten digits (0–9), with a Streamlit
 web app for interactive drawing/upload-based predictions.
